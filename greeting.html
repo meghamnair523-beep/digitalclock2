@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greeting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Greeting Message</h1>
+
+    <div id="greeting"></div>
+
+    <br><br>
+    <a href="index.html">Home</a>
+
+    <script>
+        var hour = new Date().getHours();
+
+        var greeting;
+
+        if (hour < 12) {
+            greeting = "Good Morning";
+        }
+        else if (hour < 18) {
+            greeting = "Good Afternoon";
+        }
+        else {
+            greeting = "Good Evening";
+        }
+
+        document.getElementById("greeting").innerHTML = greeting;
+    </script>
+
+</body>
+</html>

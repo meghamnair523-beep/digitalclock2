@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date and Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Current Date and Day</h1>
+
+    <div id="date"></div>
+
+    <br><br>
+    <a href="index.html">Home</a>
+
+    <script>
+        var today = new Date();
+
+        var days = [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+        ];
+
+        var day = days[today.getDay()];
+
+        var date =
+            today.getDate() + "/" +
+            (today.getMonth() + 1) + "/" +
+            today.getFullYear();
+
+        document.getElementById("date").innerHTML =
+            day + "<br>" + date;
+    </script>
+
+</body>
+</html>
